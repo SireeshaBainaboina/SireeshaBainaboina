@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hey, I'm Sireesha!
 
-<!--
-**SireeshaBainaboina/SireeshaBainaboina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **B.Tech Student | CSE (AI & ML)**
 
-Here are some ideas to get you started:
+Turning ideas into code and learning something new every day! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about software development, problem-solving, and exploring technologies. Currently focusing on Java, DSA, and building practical projects.
+
+### 💻 Tech Stack
+- **Languages:** Java | C | Python
+- **Concepts:** DSA | OOP | DBMS
+- **Tools:** Git | GitHub | VS Code
+- **Interests:** Full Stack Development | AI & ML
+
+### 🚀 Featured Project
+
+**🌱 EcoMunch**  
+AI-powered food redistribution and carbon tracking system.
+
+*Tech Stack:* FastAPI | Flutter | Dart | PostgreSQL
+
+### 🌱 Currently Exploring
+- Java & Data Structures
+- Problem Solving
+- Full Stack Development
+- Artificial Intelligence & Machine Learning
+
+### 🤝 Connect With Me
+
+💼 [LinkedIn](https://www.linkedin.com/in/sireesha-bainaboina-36b658334/)
+
+📧 [Email Me](mailto:sireeshabainaboina@gmail.com)
+
+---
+
+✨ *Learn • Build • Improve • Repeat*
